@@ -3,7 +3,7 @@
 The module offers an ergonomic environment for designers and contains additional set of features that allow users to configure security attributes for the attacks such as the severity and the likelihood of the attack. It allows users to attach counter-measures to their attacks and to detect uncountered attacks. Moreover it allows referencing other trees, importing and exporting attack trees.
 
 ![Attack Tree Module in Modelio](https://www.dropbox.com/s/6j1wk2uh0n1t8nl/attacktree.png?dl=0)
-
+[Example](https://www.dropbox.com/s/6j1wk2uh0n1t8nl/attacktree.png?dl=0)
 Attack Tree Designer id a Modelio module developed by Softeam in the context of CPSwarm. This module allows users to design attack trees and perform a set of security related operations such as configuring security threat levels of attacks, assigning counter measures, etc.
 
 [Download the Attack Tree Designer for Modelio](http://forge.modelio.org/projects/attacktree-modelio38)
