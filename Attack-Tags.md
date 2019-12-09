@@ -13,7 +13,7 @@ Here is the list of tags that can be found in an attack
 * <b>Out of Scope</b>
 * <b>Custom Tags</b> : represent customized properties created for specific needs of the designers.
 
-![](attack_tags.png)
+![](http://forge.modelio.org/attachments/download/22596/attack_tags.png)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Figure 1 : Attack Tags** 
 
 
@@ -23,7 +23,7 @@ Update Attack Tags
 
 Attacks contain a list of tags that can be updated via the property page (See Figure 2). 
 
-![](update_attack_tags.gif)
+![](http://forge.modelio.org/attachments/download/22513/update_attack_tags.gif)
 ;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Figure 2 : Update Attack Tags**
 
 ### Risk Level
@@ -46,7 +46,7 @@ When you update <b>Severity</b> and <b>Probability</b> tags of an attack, it cha
 A parent connected with <b>AND</b> connection to its children has a minimum <b>Severity</b> value equal to the maximum value of <b>Severity</b> of its children because the event of the attack cannot be happening unless all of its children events have happened and thus the Severity will be at least equal to the maximum severity value of its children. On the other hand, A parent connected with <b>OR</b> connection to its children has a minimum <b>Severity</b> value equal to the minimum value of <b>Severity</b> of its children because at least one of its children event has happened (See Figure 3). If the Severity tag is updated, the Severity tag of its parent will be updated if it is inferior to the minimum required Severity value.
 
 
-![](PropagatingSeverityRules.png)
+![](http://forge.modelio.org/attachments/download/22597/PropagatingSeverityRules.png)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Figure 3 : Propagating Severity Tags to parents**
 
 
@@ -54,7 +54,7 @@ A parent connected with <b>AND</b> connection to its children has a minimum <b>S
 A parent connected with <b>AND</b> connection to its children has a maximum <b>Probability</b> value inferior to the minimum value of <b>Probability</b> of its children. On the other hand, A parent connected with <b>OR</b> connection to its children has a minimum <b>Probability</b> value superior to the maximum value of <b>Probability</b> of its children (See Figure 4). If the Probability tag is updated, the Probability tag of its parent will be updated if it is inferior to the minimum required or if it is superior to the maximum required Probability value.
 
 
-![](PropagatingProbabilityRules.png) <br>
+![](http://forge.modelio.org/attachments/download/22598/PropagatingProbabilityRules.png) <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Figure 4 : Propagating Probability Tags to parents**  <br>  <br>
 
 
@@ -66,11 +66,11 @@ Attack Custom Tags
 You can add your own Custom Tag property to your attack by clicking the button "Add a new Custom Tag" in the property page of the selected attack (See Figure 5), specify the name and the value of your custom tag and click OK (See Figure 6). The new created Custom Tag is then displayed in the property page of the selected attack and can be modified from the property page as well. 
 
 
-![](add1.png) <br>
+![](http://forge.modelio.org/attachments/download/22602/add1.png) <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Figure 5 : Add new Custom Tag Button**  <br>  <br>
 
 
-![](add2.png) <br>
+![](http://forge.modelio.org/attachments/download/22601/add2.png) <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Figure 6 : Add new Custom Tag Dialog**  <br>  <br>
 
 ### Remove a Custom Tag
@@ -78,10 +78,10 @@ You can add your own Custom Tag property to your attack by clicking the button "
 You can remove a Custom Tag property from a selected attack by clicking the button "Remove a Custom Tag" in the property page (See Figure 7), select the custom tags you want to remove from the displayed list and click OK (See Figure 8). 
  
 
-![](remove1.png) <br>
+![](http://forge.modelio.org/attachments/download/22600/remove1.png) <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Figure 7 : Remove a Custom Tag Button**  <br>  <br>
 
 
-![](remove2.png) <br>
+![](http://forge.modelio.org/attachments/download/22599/remove2.png) <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Figure 8 : Remove a Custom Tag Dialog**  <br>  <br>
 
