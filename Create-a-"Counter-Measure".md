@@ -32,4 +32,6 @@ When you add or delete a <b>Counter Measure</b> to an attack, the background col
 
 
 ![](http://forge.modelio.org/attachments/download/22594/Counter_measure_example.png) ![](http://forge.modelio.org/attachments/download/22595/Counter_measure_example_with_AND.png)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Figure 4 : Propagation of Counter Measures to parents**
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+
+**Figure 4 : Propagation of Counter Measures to parents**
