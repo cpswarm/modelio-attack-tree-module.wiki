@@ -1,13 +1,13 @@
 The Attack Tree Designer User Interface is composed of :
 
  * <b>Model Explorer : </b> contains all the created diagrams, elements and their dependencies. The elements of a tree are organized in a hierarchy where each element is contained inside its parent. 
- * **Diagram : ** contains the root element of the tree which is connected with other elements (attacks, AND/OR logic ports). 
- * **Tools Palette : ** contains the list of available tools used bu modellers to draw the tree components (nodes, connections, counter-measures, etc)
- * **Commands : ** list of commands displayed when you right-click a model element.
- * **Property Page : ** displays the properties of the selected element such as tags, counter-measures, etc
+ * <b>Diagram : </b> contains the root element of the tree which is connected with other elements (attacks, AND/OR logic ports). 
+ * <b>Tools Palette : </b> contains the list of available tools used bu modellers to draw the tree components (nodes, connections, counter-measures, etc)
+ * <b>Commands : </b> list of commands displayed when you right-click a model element.
+ * <b>Property Page : </b> displays the properties of the selected element such as tags, counter-measures, etc
 
 ![](http://forge.modelio.org/attachments/download/22494/UI.png)
-**Figure 1: Attack Tree User Interface** 
+<b>Figure 1: Attack Tree User Interface<b> 
 
 ![](http://forge.modelio.org/attachments/download/22503/AttackTreeCommand.png)
-**Figure 2: Attack Tree Commands** 
+<b>Figure 2: Attack Tree Commands<b> 
