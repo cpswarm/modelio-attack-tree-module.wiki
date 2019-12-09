@@ -1,6 +1,6 @@
 The Attack Tree Designer User Interface is composed of :
 
- * **Model Explorer : ** contains all the created diagrams, elements and their dependencies. The elements of a tree are organized in a hierarchy where each element is contained inside its parent. 
+ * <b>Model Explorer : </b> contains all the created diagrams, elements and their dependencies. The elements of a tree are organized in a hierarchy where each element is contained inside its parent. 
  * **Diagram : ** contains the root element of the tree which is connected with other elements (attacks, AND/OR logic ports). 
  * **Tools Palette : ** contains the list of available tools used bu modellers to draw the tree components (nodes, connections, counter-measures, etc)
  * **Commands : ** list of commands displayed when you right-click a model element.
