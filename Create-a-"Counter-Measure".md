@@ -1,6 +1,7 @@
 <b>Counter Measures</b> are preventive measures that can be applied on "Attack Trees" in order to prevent potential attacks (see Figure 1).
 
 ![](http://forge.modelio.org/attachments/download/22594/Counter_measure_example.png)
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <b> Figure 1 : Example of a Counter-Measure </b>
 
 Add a Counter Measure to your Attack
