@@ -14,6 +14,6 @@ There are four available sets of tools used by Attack tree diagrams:
 
  4. Free Drawing for drawing shapes
 
-    ![](http://forge.modelio.org/attachments/download/22497/tools.png)
+       ![](http://forge.modelio.org/attachments/download/22497/tools.png)
 
     **Attack Tree Palette Tools**
