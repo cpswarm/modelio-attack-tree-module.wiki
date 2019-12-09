@@ -2,11 +2,11 @@ The "AutoLayout" feature adds visibility and provide ergonomic modelling environ
 
 ![](http://forge.modelio.org/attachments/download/22511/autolayout_command.gif)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **AutoLayout command**
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <b> AutoLayout command </b>
 
 
 AutoLayout is helpful with complex trees as it is illustrated by Figure 2. 
 
 ![](http://forge.modelio.org/attachments/download/22512/autolayout.png)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ** Example of AutoLayout Command applied on a random tree **
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <b> Example of AutoLayout Command applied on a random tree </b>
