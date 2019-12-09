@@ -1,4 +1,4 @@
-1. [Download Attack Tree Designer Module JMdac file.](http://forge.modelio.org/projects/attacktree-modelio38/files)<br><br>
+1. [Download Attack Tree Designer Module JMdac file.](http://forge.modelio.org/projects/attacktree-modelio38/files)
 
 2. Start Modelio environment and create a new UML project <br>
 ![](http://forge.modelio.org/attachments/download/22484/create_project.png)
