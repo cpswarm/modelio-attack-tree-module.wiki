@@ -9,7 +9,7 @@
 **Figure 1 : Attack Tree Designer Environment**
 
  * [Introduction to Attack Trees](#introduction_attack_trees)
- * [[introduction_attack_trees|Introduction to Attack Trees]]
+ * [[introduction_attack_trees]] Introduction to Attack Trees
  * [[attack_tree_designer_overview|Attack Tree Designer Overview]]
 
 ## Installation
