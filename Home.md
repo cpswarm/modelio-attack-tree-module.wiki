@@ -1,19 +1,45 @@
-# Attack Tree Designer
-“Attack Tree Designer” is a Modelio module developed by Softeam that allows Modelio users to design attack trees diagrams showing how an asset or a target might be attacked. These diagrams are intended for security specialists for modelling the attacks that occur on IT systems or cyber physical systems and describe the events that lead to the attack in the form of a tree in which the attack is represented by the root element which is related with “OR” and “AND” conditions to the children that represent the sequence of events that lead to the root attack. Figure XYZ depicts an example of the attack tree diagram of the security attack “Steal a member of a swarm of cyber-physical systems.
-The module offers an ergonomic environment for designers and contains additional set of features that allow users to configure security attributes for the attacks such as the severity and the likelihood of the attack. It allows users to attach counter-measures to their attacks and to detect uncountered attacks. Moreover it allows referencing other trees, importing and exporting attack trees.
 
-![Attack Tree Module in Modelio](https://www.dropbox.com/s/6j1wk2uh0n1t8nl/attacktree.png?dl=0)
-[Example](https://www.dropbox.com/s/6j1wk2uh0n1t8nl/attacktree.png?dl=0)
-Attack Tree Designer id a Modelio module developed by Softeam in the context of CPSwarm. This module allows users to design attack trees and perform a set of security related operations such as configuring security threat levels of attacks, assigning counter measures, etc.
+# Attack Tree Designer - User Manual
 
-[Download the Attack Tree Designer for Modelio](http://forge.modelio.org/projects/attacktree-modelio38)
+## Introduction
 
-Or
-
-[Download from GitHub](https://github.com/cpswarm/modelio-attack-tree-module)
+**Attack Tree Designer** is an Open Source modelling tool conceived for designing attack trees. *"Attack Trees"* are models designed for dissecting the anatomy of the threats that can occur on IT Systems or Cyber-Physical Systems. **Attack Tree Designer** allows modelers and security analysts to design hierarchical diagrams that show how an asset, or a target, might be attacked which illustrates the security challenges that exist in the ecosystem that it operates in.
 
 
-[Wiki Page Attack Tree Designer for Modelio](http://forge.modelio.org/projects/attack-tree-modelio38-user-manual-english/wiki/Wiki)
+![](Example.png =600x) <br>
+**Figure 1 : Attack Tree Designer Environment**  <br>  <br>
 
 
+ * [[introduction_attack_trees|Introduction to Attack Trees]]
+ * [[attack_tree_designer_overview|Attack Tree Designer Overview]]
+
+## Installation
+
+ * [[installation_modelio|Installation of Modelio]]
+ * [[deployment_module|Deployment of "Attack Tree Designer" module in Modelio]]
+
+## How to use
+
+ * [[overview_environment|Overview of the modelling environment]]
+ * [[tools|Diagram Palette Tools]]
+ * [[attack_tree_commands|Attack Tree Commands]]
+ * [[attack_tree_property_page|Attack Tree Property Page]]
+ * [[create_diagram|Create an "Attack Tree" Diagram]]
+ * [[create_attack|Create a new "Attack" element]]
+ * [[create_connections|Create "Connections" between "Attacks"]]
+ * [[create_counter_measure|Create a "Counter Measure"]]
+ * [[create_reference|Create a "Reference" to other attack trees]]
+ * [[autolayout|Auto-Layout Attack Tree Diagram]]
+ * [[update_attack_tags|Attack Tags]]
+ * [[masking_and_unmasking|Masking and Unmasking sub trees]]
+ * [[import_and_export|Importing and Exporting Attack Trees]]
+ * [[create_threat_analysis_dependency|Create Threat Analysis Dependency]]
+
+## Examples of attack trees
+
+Examples of attack trees can be found [here](http://forge.modelio.org/projects/attacktree-modelio38/files). These examples have been designed throughout the H2020 research project [CPSwarm](https://www.cpswarm.eu/).
+
+
+![](Modify-Firmware-Diagram.png =x600) <br>
+**Example of an Attack Tree : "Modify-Firmware"**
 
