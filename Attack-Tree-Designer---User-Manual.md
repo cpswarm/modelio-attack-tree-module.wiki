@@ -6,29 +6,29 @@
 **Figure 1 : Attack Tree Designer Environment**
 
  * [[Introduction to Attack Trees]]
- * [[attack_tree_designer_overview|Attack Tree Designer Overview]]
+ * [[Attack Tree Designer Overview]]
 
 ## Installation
 
- * [[installation_modelio|Installation of Modelio]]
- * [[deployment_module|Deployment of "Attack Tree Designer" module in Modelio]]
+ * [[Installation of Modelio]]
+ * [[Deployment of "Attack Tree Designer" module in Modelio]]
 
 ## How to use
 
- * [[overview_environment|Overview of the modelling environment]]
- * [[tools|Diagram Palette Tools]]
- * [[attack_tree_commands|Attack Tree Commands]]
- * [[attack_tree_property_page|Attack Tree Property Page]]
- * [[create_diagram|Create an "Attack Tree" Diagram]]
- * [[create_attack|Create a new "Attack" element]]
- * [[create_connections|Create "Connections" between "Attacks"]]
- * [[create_counter_measure|Create a "Counter Measure"]]
- * [[create_reference|Create a "Reference" to other attack trees]]
- * [[autolayout|Auto-Layout Attack Tree Diagram]]
- * [[update_attack_tags|Attack Tags]]
- * [[masking_and_unmasking|Masking and Unmasking sub trees]]
- * [[import_and_export|Importing and Exporting Attack Trees]]
- * [[create_threat_analysis_dependency|Create Threat Analysis Dependency]]
+ * [[Overview of the modelling environment]]
+ * [[Diagram Palette Tools]]
+ * [[Attack Tree Commands]]
+ * [[Attack Tree Property Page]]
+ * [[Create an "Attack Tree" Diagram]]
+ * [[Create a new "Attack" element]]
+ * [[Create "Connections" between "Attacks"]]
+ * [[Create a "Counter Measure"]]
+ * [[Create a "Reference" to other attack trees]]
+ * [[Auto-Layout Attack Tree Diagram]]
+ * [[Attack Tags]]
+ * [[Masking and Unmasking sub trees]]
+ * [[Importing and Exporting Attack Trees]]
+ * [[Create Threat Analysis Dependency]]
 
 ## Examples of attack trees
 
