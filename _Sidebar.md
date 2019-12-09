@@ -1,4 +1,4 @@
-## [Attack Tree Designer User Manual Home]()
+## [User Manual Home]()
 
 ### Introduction
 
