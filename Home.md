@@ -4,7 +4,7 @@
 
 **Attack Tree Designer** is an Open Source modelling tool conceived for designing attack trees. *"Attack Trees"* are models designed for dissecting the anatomy of the threats that can occur on IT Systems or Cyber-Physical Systems. **Attack Tree Designer** allows modelers and security analysts to design hierarchical diagrams that show how an asset, or a target, might be attacked which illustrates the security challenges that exist in the ecosystem that it operates in.
 
-![](http://forge.modelio.org/attachments/download/22610/Example.png)
+![](https://raw.githubusercontent.com/wiki/Modelio-R-D/AttackTreeDesigner/images/Example.png)
 **Figure 1 : Attack Tree Designer Environment**
 
  * [[Introduction to Attack Trees]]
