@@ -6,8 +6,8 @@ The Attack Tree Designer User Interface is composed of :
  * <b>Commands : </b> list of commands displayed when you right-click a model element.
  * <b>Property Page : </b> displays the properties of the selected element such as tags, counter-measures, etc
 
-![](http://forge.modelio.org/attachments/download/22494/UI.png)
+![](https://raw.githubusercontent.com/wiki/Modelio-R-D/AttackTreeDesigner/images/UI.png)
 <b>Figure 1: Attack Tree User Interface<b> 
 
-![](http://forge.modelio.org/attachments/download/22503/AttackTreeCommand.png)
+![](https://raw.githubusercontent.com/wiki/Modelio-R-D/AttackTreeDesigner/images/AttackTreeCommand.png)
 <b>Figure 2: Attack Tree Commands<b> 
