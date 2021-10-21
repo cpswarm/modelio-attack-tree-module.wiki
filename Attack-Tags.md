@@ -14,6 +14,7 @@ Here is the list of tags that can be found in an attack
 * <b>Custom Tags</b> : represent customized properties created for specific needs of the designers.
 
 ![](https://raw.githubusercontent.com/wiki/Modelio-R-D/AttackTreeDesigner/images/attack_tags.png)
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Figure 1 : Attack Tags** 
 
 
@@ -24,6 +25,7 @@ Update Attack Tags
 Attacks contain a list of tags that can be updated via the property page (See Figure 2). 
 
 ![](https://raw.githubusercontent.com/wiki/Modelio-R-D/AttackTreeDesigner/images/update_attack_tags.gif)
+
 ;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Figure 2 : Update Attack Tags**
 
 ### Risk Level
@@ -47,6 +49,7 @@ A parent connected with <b>AND</b> connection to its children has a minimum <b>S
 
 
 ![](https://raw.githubusercontent.com/wiki/Modelio-R-D/AttackTreeDesigner/images/PropagatingSeverityRules.png)
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Figure 3 : Propagating Severity Tags to parents**
 
 
@@ -66,11 +69,13 @@ Attack Custom Tags
 You can add your own Custom Tag property to your attack by clicking the button "Add a new Custom Tag" in the property page of the selected attack (See Figure 5), specify the name and the value of your custom tag and click OK (See Figure 6). The new created Custom Tag is then displayed in the property page of the selected attack and can be modified from the property page as well. 
 
 
-![](https://raw.githubusercontent.com/wiki/Modelio-R-D/AttackTreeDesigner/images/add1.png) <br>
+![](https://raw.githubusercontent.com/wiki/Modelio-R-D/AttackTreeDesigner/images/add1.png) <br
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Figure 5 : Add new Custom Tag Button**  <br>  <br>
 
 
 ![](https://raw.githubusercontent.com/wiki/Modelio-R-D/AttackTreeDesigner/images/add2.png) <br>
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Figure 6 : Add new Custom Tag Dialog**  <br>  <br>
 
 ### Remove a Custom Tag
@@ -79,9 +84,11 @@ You can remove a Custom Tag property from a selected attack by clicking the butt
  
 
 ![](https://raw.githubusercontent.com/wiki/Modelio-R-D/AttackTreeDesigner/images/remove1.png) <br>
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Figure 7 : Remove a Custom Tag Button**  <br>  <br>
 
 
 ![](https://raw.githubusercontent.com/wiki/Modelio-R-D/AttackTreeDesigner/images/remove2.png) <br>
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Figure 8 : Remove a Custom Tag Dialog**  <br>  <br>
 
