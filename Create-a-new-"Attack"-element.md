@@ -1,4 +1,4 @@
 To add a new attack in the diagram, simply click the "create attack" tool and place the new attack in the diagram.
 
-![](http://forge.modelio.org/attachments/download/22507/create_attack.gif)
+![](https://raw.githubusercontent.com/wiki/Modelio-R-D/AttackTreeDesigner/images/create_attack.gif)
 <b> Create a new attack element </b>
